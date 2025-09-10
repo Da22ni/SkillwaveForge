@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 bg-emerald-600 text-white hover:bg-emerald-700 transition; }
+.card { @apply bg-white rounded-2xl shadow p-6; }
+.input { @apply border rounded-lg px-3 py-2 w-full; }
+.select { @apply border rounded-lg px-3 py-2 w-full bg-white; }
+.table { @apply w-full text-left border-collapse; }
+.table th,.table td { @apply border border-slate-200 px-3 py-2; }
